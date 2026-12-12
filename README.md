@@ -40,8 +40,8 @@
 | 그래프 (Graph) | 63문제 | [📁 Graph](./Graph/) |
 | 브루트포스 (Brute-Force) | 57문제 | [📁 Brute-Force](./Brute-Force/) |
 | 구현 | 41문제 | [📁 Implementation](./구현/) |
+| 동적 계획법 (DP) | 27문제 | [📁 DP](./DP/) |
 | 재귀(Recursion) | 26문제 | [📁 Recursion](./Recursion/) |
-| 동적 계획법 (DP) | 26문제 | [📁 DP](./DP/) |
 | 그리디 (Greedy) | 23문제 | [📁 Greedy](./Greedy/) |
 | 수학 | 18문제 | [📁 수학](./수학/) |
 | 이분 탐색 (Binary-Search) | 17문제 | [📁 Binary-Search](./Binary-Search/) |
